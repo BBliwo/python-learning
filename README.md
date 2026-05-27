@@ -1,2 +1,9 @@
 # python-learning
-My python  learning notes and practice projects
+This repository records my Python learning process and practice projects.
+
+## Learning Topics
+
+-Python basics
+-Automation scripts
+-RPA practice
+-AI workflow experiments
